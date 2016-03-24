@@ -37,6 +37,7 @@ wget https://github.com/openvstorage/docker-tools/blob/master/hyperconverged/ope
 chmod +x ovscluster.sh
 ```
 This needs to be done on all hosts!
+(alternative: clone the repo)
 
 ## INSTALLING/RUNNING THE CLUSTER
 **NOTE:** you need a free IP range for the weave network. We use 10.250.0.0/16 as an example here.
