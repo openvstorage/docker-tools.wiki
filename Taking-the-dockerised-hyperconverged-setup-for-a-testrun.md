@@ -1,4 +1,9 @@
 ## PREREQUISITES
+
+### Hardware
+
+You need one or two hosts with a number of spare disks to assign to OpenvStorage. 
+
 ### Install docker
 
 For example, on Ubuntu 14.04:
