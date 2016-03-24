@@ -60,3 +60,10 @@ Again you'll get a bash shell inside the container. Do not exit as otherwise thi
 
 Open **https://\<IP_OF_FIRST_HOST\>** to open the GUI. Refer to the OpenvStorage documentation on how to proceed
 from here.
+
+## CLEANUP
+* exit the bash shells will cleanup the containers
+* stop weave network via:
+```
+weave stop && weave reset
+```
