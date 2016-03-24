@@ -30,6 +30,13 @@ gzip -dc ovshc_unstable_img.tar.gz | docker load
 ```
 This needs to be done on all hosts!
 
+### Fetch the ovscluster.sh script
+```
+wget https://github.com/openvstorage/docker-tools/raw/master/hyperconverged/ovscluster.sh
+chmod +x ovscluster.sh
+```
+This needs to be done on all hosts!
+
 ## INSTALLING/RUNNING THE CLUSTER
 **NOTE:** you need a free IP range for the weave network. We use 10.250.0.0/16 as an example here.
 
