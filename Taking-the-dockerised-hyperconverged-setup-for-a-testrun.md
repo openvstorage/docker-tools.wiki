@@ -33,6 +33,7 @@ This needs to be done on all hosts!
 ### Fetch the ovscluster.sh script
 ```
 wget https://github.com/openvstorage/docker-tools/raw/master/hyperconverged/ovscluster.sh
+wget https://github.com/openvstorage/docker-tools/blob/master/hyperconverged/openvstorage_preconfig.template
 chmod +x ovscluster.sh
 ```
 This needs to be done on all hosts!
