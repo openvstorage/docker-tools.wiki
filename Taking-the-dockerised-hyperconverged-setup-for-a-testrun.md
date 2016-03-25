@@ -61,7 +61,7 @@ Open **https://\<IP_OF_FIRST_HOST\>** to open the GUI. Refer to the OpenvStorage
 from here.
 
 ## CLEANUP
-* exit the bash shells will cleanup the containers
+* exiting the bash shells will cleanup the containers
 * stop weave network via:
 ```
 weave stop && weave reset
