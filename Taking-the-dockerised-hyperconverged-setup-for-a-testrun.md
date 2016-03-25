@@ -25,7 +25,7 @@ sudo chmod a+x /usr/local/bin/weave
 ## PREPARING
 ### Fetching/installing the docker image
 ```
-wget http://fileserver.openvstorage.com/Engineering/docker/ovshc_unstable_img.tar.gz
+wget https://github.com/openvstorage/docker-tools/releases/download/20160325/ovshc_unstable_img.tar.gz
 gzip -dc ovshc_unstable_img.tar.gz | docker load
 ```
 This needs to be done on all hosts!
