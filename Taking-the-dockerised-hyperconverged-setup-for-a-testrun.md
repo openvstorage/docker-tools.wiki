@@ -50,7 +50,7 @@ You'll get a bash shell inside the first container. Do not exit as otherwise thi
 
 ### Second host
 ```
-weave launch --ipalloc-range 10.250.0.0/16 \<IP_OF_FIRST_HOST\>
+weave launch --ipalloc-range 10.250.0.0/16 <IP_OF_FIRST_HOST>
 ./ovscluster.sh join ovshc2 10.250.0.2/16
 ```
 Again you'll get a bash shell inside the container. Do not exit as otherwise things will be removed again! 
