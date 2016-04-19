@@ -6,6 +6,8 @@ You need one or two hosts with a number of spare disks to assign to OpenvStorage
 
 ### Install docker
 
+See https://docs.docker.com/engine/installation/ for instructions.
+
 For example, on Ubuntu 14.04:
 ```
 sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 58118E89F3A912897C070ADBF76221572C52609D
@@ -25,8 +27,7 @@ sudo chmod a+x /usr/local/bin/weave
 ## PREPARING
 ### Fetching/installing the docker image
 ```
-wget https://github.com/openvstorage/docker-tools/releases/download/20160325/ovshc_unstable_img.tar.gz
-gzip -dc ovshc_unstable_img.tar.gz | docker load
+docker pull docker.openvstorage.org/ovshc/unstable
 ```
 This needs to be done on all hosts!
 
